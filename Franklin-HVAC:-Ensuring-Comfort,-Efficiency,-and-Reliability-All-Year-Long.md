@@ -1,3 +1,3 @@
-[text](https://files.cdn-files-a.com/uploads/10914417/normal_69453ea2a81c3.jpg)
+![alt](https://files.cdn-files-a.com/uploads/10914417/normal_69453ea2a81c3.jpg)
 
 For residents of Franklin, choosing a trusted provider for [Franklin HVAC](https://6854e15a48689.site123.me/blog/franklin-hvac-ensuring-comfort-efficiency-and-reliability-all-year-long) Service isn’t just about convenience—it’s about safety, efficiency, and peace of mind. This article explores the essentials of HVAC systems, common problems, the benefits of timely repair, and why partnering with a reliable local expert makes all the difference.
